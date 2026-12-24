@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Schorr's Mobile Repairs — Fast, Trusted Local Service</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Poppins", "sans-serif"],
+            },
+            colors: {
+              ink: "#0A0A0A",
+              signal: "#EA580C",
+              sand: "#E7E0D5",
+              sandlight: "#F5F2EC",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-sandlight text-ink antialiased selection:bg-signal selection:text-white">
+    <!-- Top Utility Bar -->
+    <div class="bg-ink text-sand text-xs border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between">
+        <span class="truncate">Mobile repairs &amp; local dispatch • Same-day availability</span>
+        <a
+          href="tel:7657493976"
+          class="font-medium text-white hover:text-signal transition-colors shrink-0 ml-4"
+        >
+          Call: (765) 749-3976
+        </a>
+      </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-ink/95 backdrop-blur-md border-b border-sand/20 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+        <a href="#" class="flex items-center gap-3 shrink-0">
+          <img
+            src="image/schorr-logo.png"
+            alt="Schorr's Mobile Repairs logo"
+            class="h-12 w-auto object-contain"
+          />
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-sand/85">
+          <a href="#" class="hover:text-signal transition-colors">Home</a>
+          <a href="#about" class="hover:text-signal transition-colors">About us</a>
+          <a href="#services" class="hover:text-signal transition-colors">Services</a>
+          <a href="#sure-club" class="hover:text-signal transition-colors">Join SURE Club</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a
+            href="tel:7657493976"
+            class="hidden sm:inline-flex items-center px-4 py-2.5 rounded-full text-sm font-medium text-sand border border-sand/30 hover:border-signal hover:text-white transition-colors"
+          >
+            (765) 749 3976
+          </a>
+          <a
+            href="#sure-club"
+            class="inline-flex items-center px-5 py-2.5 rounded-full text-sm font-semibold bg-signal text-white hover:bg-orange-500 transition-colors"
+          >
+            Join SURE Club
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section (80dvh + Remote Vehicle Repair Photo) -->
+      <section class="relative min-h-[95dvh] flex items-center overflow-hidden bg-ink text-white">
+        <!-- Replace src with a verified direct images.unsplash.com/photo-... URL -->
+        <img
+          src=".\image\hero-BG.jpg"
+          alt="Vehicle repair in a remote roadside location"
+          class="absolute inset-0 w-full h-full object-cover object-center opacity-55"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/70 to-ink/35 pointer-events-none"
+        ></div>
+        <div
+          class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-sandlight to-transparent pointer-events-none"
+        ></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-16">
+          <div class="max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ink/80 border border-sand/30 text-xs font-medium text-sand mb-6">
+              <span class="w-2 h-2 rounded-full bg-signal"></span>
+              Competent • Reliable • Affordable
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.06]">
+              Mobile repairs that come to you—built on local trust.
+            </h1>
+            <p class="mt-6 text-base sm:text-lg text-sand max-w-2xl leading-relaxed">
+              Fast on-site diagnostics, transparent pricing, and priority member care through the SURE Club.
+            </p>
+            <div class="mt-9 flex flex-wrap items-center gap-4">
+              <a
+                href="tel:7657493976"
+                class="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-signal text-white font-semibold text-sm hover:bg-orange-500 transition-colors shadow-lg shadow-black/40"
+              >
+                Call for Help
+              </a>
+              <a
+                href="#sure-club"
+                class="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-ink/80 text-sand font-semibold text-sm border border-sand/40 hover:bg-sand hover:text-ink transition-colors"
+              >
+                Join the Sure Club
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="py-20 sm:py-24 bg-sandlight border-b border-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div class="max-w-2xl">
+              <p class="text-xs font-semibold uppercase tracking-widest text-signal">
+                What We Do
+              </p>
+              <h2 class="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-ink">
+                Our Services
+              </h2>
+              <p class="mt-3 text-ink/75 text-base">
+                We are Competent, Reliable and Affordable, providing trusted, professional service with local care.
+              </p>
+            </div>
+            <a
+              href="tel:7657493976"
+              class="text-sm font-semibold text-ink hover:text-signal transition-colors"
+            >
+              Book a mobile dispatch →
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="group bg-white rounded-2xl p-6 border border-sand shadow-sm hover:border-signal transition-all">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-ink text-sand font-semibold text-sm group-hover:bg-signal group-hover:text-white transition-colors">
+                01
+              </span>
+              <h3 class="mt-5 text-lg font-semibold text-ink">Service 01</h3>
+              <p class="mt-2 text-sm text-ink/70 leading-relaxed">
+                On-site inspections and rapid troubleshooting wherever you are parked.
+              </p>
+            </div>
+
+            <div class="group bg-white rounded-2xl p-6 border border-sand shadow-sm hover:border-signal transition-all">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-ink text-sand font-semibold text-sm group-hover:bg-signal group-hover:text-white transition-colors">
+                02
+              </span>
+              <h3 class="mt-5 text-lg font-semibold text-ink">Service 02</h3>
+              <p class="mt-2 text-sm text-ink/70 leading-relaxed">
+                Preventative maintenance designed to keep downtime low and reliability high.
+              </p>
+            </div>
+
+            <div class="group bg-white rounded-2xl p-6 border border-sand shadow-sm hover:border-signal transition-all">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-ink text-sand font-semibold text-sm group-hover:bg-signal group-hover:text-white transition-colors">
+                03
+              </span>
+              <h3 class="mt-5 text-lg font-semibold text-ink">Service 03</h3>
+              <p class="mt-2 text-sm text-ink/70 leading-relaxed">
+                Direct component replacements using dependable parts and clear estimates.
+              </p>
+            </div>
+
+            <div class="group bg-white rounded-2xl p-6 border border-sand shadow-sm hover:border-signal transition-all">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-ink text-sand font-semibold text-sm group-hover:bg-signal group-hover:text-white transition-colors">
+                04
+              </span>
+              <h3 class="mt-5 text-lg font-semibold text-ink">Service 04</h3>
+              <p class="mt-2 text-sm text-ink/70 leading-relaxed">
+                Priority support and recurring checkups for SURE Club members.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About & SURE Club Section -->
+      <section id="about" class="py-20 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+              <p class="text-xs font-semibold uppercase tracking-widest text-signal">
+                About Us
+              </p>
+              <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink">
+                Schorr&apos;s Mobile Repairs
+              </h2>
+              <p class="text-ink/75 leading-relaxed">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vitae laborum, non repudiandae fuga nihil ullam esse at aliquam voluptatibus unde nisi ut nostrum aspernatur sequi quaerat assumenda enim reiciendis possimus.
+              </p>
+              <p class="text-ink/75 leading-relaxed">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vitae laborum, non repudiandae fuga nihil ullam esse at aliquam voluptatibus unde nisi ut nostrum aspernatur sequi quaerat assumenda enim reiciendis possimus.
+              </p>
+
+              <div id="sure-club" class="pt-2 flex flex-wrap items-center gap-4">
+                <a
+                  href="#"
+                  class="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-ink text-white text-sm font-semibold hover:bg-signal transition-colors"
+                >
+                  Join the SURE Club
+                </a>
+                <div class="inline-flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-sandlight border border-sand">
+                  <img
+                    src="image/google-review.png"
+                    alt="Google reviews rating"
+                    class="h-8 w-auto object-contain"
+                  />
+                  <span class="text-xs font-medium text-ink/80">Verified local reviews</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="relative rounded-3xl overflow-hidden">
+                <img
+                  src="image/schorr-mechanic.png"
+                  alt="Schorr's Mobile Repairs technician"
+                  class="w-full h-full object-cover aspect-[4/5]"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-ink text-sand/75 border-t border-sand/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="flex flex-col md:flex-row md:items-start justify-between gap-10 pb-10 border-b border-white/10">
+          <div class="space-y-3 max-w-sm">
+            <img
+              src="image/schorr-logo.png"
+              alt="Schorr's Mobile Repairs logo"
+              class="h-9 w-auto object-contain brightness-0 invert"
+            />
+            <p class="text-sm text-sand/75">
+              Trusted mobile repair service with local care and direct dispatch.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-12 text-sm">
+            <div class="space-y-2.5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-white">Navigation</p>
+              <ul class="space-y-2">
+                <li><a href="#" class="hover:text-signal transition-colors">Home</a></li>
+                <li><a href="#about" class="hover:text-signal transition-colors">About</a></li>
+                <li><a href="#services" class="hover:text-signal transition-colors">Services</a></li>
+                <li><a href="tel:7657493976" class="hover:text-signal transition-colors">Contact</a></li>
+                <li><a href="#sure-club" class="hover:text-signal transition-colors">The SURE Club</a></li>
+              </ul>
+            </div>
+
+            <div class="space-y-2.5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-white">Social</p>
+              <ul class="space-y-2">
+                <li><a href="#" class="hover:text-signal transition-colors">Facebook</a></li>
+                <li><a href="#" class="hover:text-signal transition-colors">Instagram</a></li>
+                <li><a href="#" class="hover:text-signal transition-colors">YouTube</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand/60">
+          <p>
+            Copyright © 2026. Site created and administered by
+            <a
+              href="https://www.google.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-sand hover:text-signal underline underline-offset-4"
+            >
+              Power Project LLC
+            </a>
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
